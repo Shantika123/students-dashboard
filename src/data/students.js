@@ -1,0 +1,16 @@
+const students = [
+  {
+    id: 1,
+    name: "Rahul Sharma",
+    email: "rahul@gmail.com",
+    age: 22,
+  },
+  {
+    id: 2,
+    name: "Priya Singh",
+    email: "priya@gmail.com",
+    age: 21,
+  },
+];
+
+export default students;
